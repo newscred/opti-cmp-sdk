@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.1.4](https://github.com/newscred/opti-cmp-sdk/compare/js-0.1.3...js-0.1.4) (2026-12-17)
+
+
+### Features
+
+* **js:** generate from latest specification ([41e7ef7](https://github.com/newscred/opti-cmp-sdk/commit/41e7ef77f633260f3b3e8a8da1d5489e5455b57f))
+
 ## [0.1.3](https://github.com/newscred/opti-cmp-sdk/compare/js-0.1.2...js-0.1.3) (2026-11-27)
 
 
